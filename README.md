@@ -4,6 +4,12 @@ What happens if a scheduled import runs twice? This project shows how to keep a 
 
 The working example imports five-minute CPU measurements. The included CSV is entirely synthetic. You can run the offline demo without a hypervisor, a telemetry server or database credentials.
 
+## Learn how the pipeline works
+
+[Start the five short lessons](docs/learn/README.md). Follow one measurement into SQL Server, change the input, investigate a retry, score a prediction by hand and write a gap detector. You can read the worked examples without installing anything.
+
+If the same file is imported twice, a query can count 96 rows even when only 48 measurements exist. [Work through the retry investigation](docs/learn/03-retries.md) to see why.
+
 ## Try the importer
 
 From the repository root, use Node.js 24 and npm.

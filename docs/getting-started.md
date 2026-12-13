@@ -2,6 +2,8 @@
 
 The goal is to see two audit rows, one dataset version and 48 stored observations. Start with a checkout that includes the importer, SQL project and example. Run shell commands from the repository root.
 
+For the reasoning behind each step, follow [one observation](learn/01-observation.md) and [investigate a retry](learn/03-retries.md). The [gap exercise](learn/05-extension.md) can be done entirely offline after installing dependencies.
+
 ## 1. Inspect the sample offline
 
 Use Node.js 24 with npm. Installation needs access to the dependency registry. The dry run itself works offline.

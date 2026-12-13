@@ -1,4 +1,4 @@
-# Decision 0001 — Keep the import transaction in SQL Server
+# Decision 0001 - Keep the import transaction in SQL Server
 
 ## Problem
 
