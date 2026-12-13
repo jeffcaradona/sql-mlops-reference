@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# The fixture's SHA-256 covers the line endings in the working copy.
+examples/proxmox-cpu/synthetic.csv text eol=lf
+*.zip binary
+*.dacpac binary

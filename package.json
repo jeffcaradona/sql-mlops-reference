@@ -1,0 +1,21 @@
+{
+  "name": "sql-mlops-reference",
+  "version": "0.1.0",
+  "description": "Reproducible dataset ingestion with Node.js and SQL Server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeffcaradona/sql-mlops-reference.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "import:proxmox": "node src/cli/import-proxmox.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "mssql": "^12.8.4"
+  },
+  "private": true
+}
